@@ -1,0 +1,3502 @@
+{
+"title": {
+"dur": 4.24,
+"words": [
+{
+"text": "日",
+"type": "word",
+"start": 0,
+"end": 0.3
+},
+{
+"text": "本",
+"type": "word",
+"start": 0.3,
+"end": 0.4
+},
+{
+"text": "で",
+"type": "word",
+"start": 0.4,
+"end": 0.48
+},
+{
+"text": "困っ",
+"type": "word",
+"start": 0.48,
+"end": 0.907
+},
+{
+"text": "た",
+"type": "word",
+"start": 0.907,
+"end": 1.093
+},
+{
+"text": "ら、",
+"type": "word",
+"start": 1.093,
+"end": 1.44
+},
+{
+"text": "一",
+"type": "word",
+"start": 1.44,
+"end": 1.68
+},
+{
+"text": "行",
+"type": "word",
+"start": 1.68,
+"end": 1.92
+},
+{
+"text": "打",
+"type": "word",
+"start": 1.92,
+"end": 2
+},
+{
+"text": "つ",
+"type": "word",
+"start": 2,
+"end": 2.08
+},
+{
+"text": "だ",
+"type": "word",
+"start": 2.08,
+"end": 2.6
+},
+{
+"text": "け。",
+"type": "word",
+"start": 2.6,
+"end": 3.2
+},
+{
+"text": "コ",
+"type": "word",
+"start": 3.2,
+"end": 3.28
+},
+{
+"text": "マッ",
+"type": "word",
+"start": 3.28,
+"end": 3.52
+},
+{
+"text": "タ",
+"type": "word",
+"start": 3.52,
+"end": 3.6
+},
+{
+"text": "で",
+"type": "word",
+"start": 3.6,
+"end": 3.8
+},
+{
+"text": "す。",
+"type": "word",
+"start": 3.8,
+"end": 4.32
+}
+],
+"text": "日本で困ったら、一行打つだけ。コマッタです。",
+"ends": [
+3.2,
+4.32
+]
+},
+"problem": {
+"dur": 8.4,
+"words": [
+{
+"text": "困っ",
+"type": "word",
+"start": 0,
+"end": 0.36
+},
+{
+"text": "た",
+"type": "word",
+"start": 0.36,
+"end": 0.48
+},
+{
+"text": "と",
+"type": "word",
+"start": 0.48,
+"end": 0.72
+},
+{
+"text": "き、",
+"type": "word",
+"start": 0.72,
+"end": 1.04
+},
+{
+"text": "情",
+"type": "word",
+"start": 1.04,
+"end": 1.28
+},
+{
+"text": "報",
+"type": "word",
+"start": 1.28,
+"end": 1.52
+},
+{
+"text": "は",
+"type": "word",
+"start": 1.52,
+"end": 1.68
+},
+{
+"text": "も",
+"type": "word",
+"start": 1.68,
+"end": 1.8
+},
+{
+"text": "う",
+"type": "word",
+"start": 1.8,
+"end": 1.92
+},
+{
+"text": "あ",
+"type": "word",
+"start": 1.92,
+"end": 2.04
+},
+{
+"text": "り",
+"type": "word",
+"start": 2.04,
+"end": 2.16
+},
+{
+"text": "ま",
+"type": "word",
+"start": 2.16,
+"end": 2.28
+},
+{
+"text": "す。",
+"type": "word",
+"start": 2.28,
+"end": 2.96
+},
+{
+"text": "足",
+"type": "word",
+"start": 2.96,
+"end": 3.04
+},
+{
+"text": "り",
+"type": "word",
+"start": 3.04,
+"end": 3.12
+},
+{
+"text": "な",
+"type": "word",
+"start": 3.12,
+"end": 3.24
+},
+{
+"text": "い",
+"type": "word",
+"start": 3.24,
+"end": 3.36
+},
+{
+"text": "の",
+"type": "word",
+"start": 3.36,
+"end": 3.56
+},
+{
+"text": "は、",
+"type": "word",
+"start": 3.56,
+"end": 3.84
+},
+{
+"text": "ど",
+"type": "word",
+"start": 3.84,
+"end": 3.96
+},
+{
+"text": "れ",
+"type": "word",
+"start": 3.96,
+"end": 4.08
+},
+{
+"text": "を",
+"type": "word",
+"start": 4.08,
+"end": 4.28
+},
+{
+"text": "開",
+"type": "word",
+"start": 4.28,
+"end": 4.48
+},
+{
+"text": "く",
+"type": "word",
+"start": 4.48,
+"end": 4.64
+},
+{
+"text": "か",
+"type": "word",
+"start": 4.64,
+"end": 4.8
+},
+{
+"text": "と、",
+"type": "word",
+"start": 4.8,
+"end": 5.28
+},
+{
+"text": "開",
+"type": "word",
+"start": 5.28,
+"end": 5.44
+},
+{
+"text": "い",
+"type": "word",
+"start": 5.44,
+"end": 5.56
+},
+{
+"text": "た",
+"type": "word",
+"start": 5.56,
+"end": 5.68
+},
+{
+"text": "先",
+"type": "word",
+"start": 5.68,
+"end": 5.92
+},
+{
+"text": "で、",
+"type": "word",
+"start": 5.92,
+"end": 6.4
+},
+{
+"text": "読",
+"type": "word",
+"start": 6.4,
+"end": 6.48
+},
+{
+"text": "め",
+"type": "word",
+"start": 6.48,
+"end": 6.64
+},
+{
+"text": "な",
+"type": "word",
+"start": 6.64,
+"end": 6.84
+},
+{
+"text": "い、",
+"type": "word",
+"start": 6.84,
+"end": 7.12
+},
+{
+"text": "頼",
+"type": "word",
+"start": 7.12,
+"end": 7.28
+},
+{
+"text": "め",
+"type": "word",
+"start": 7.28,
+"end": 7.36
+},
+{
+"text": "な",
+"type": "word",
+"start": 7.36,
+"end": 7.48
+},
+{
+"text": "い",
+"type": "word",
+"start": 7.48,
+"end": 7.6
+},
+{
+"text": "こ",
+"type": "word",
+"start": 7.6,
+"end": 7.72
+},
+{
+"text": "と",
+"type": "word",
+"start": 7.72,
+"end": 7.84
+},
+{
+"text": "で",
+"type": "word",
+"start": 7.84,
+"end": 7.96
+},
+{
+"text": "す。",
+"type": "word",
+"start": 7.96,
+"end": 8.48
+}
+],
+"text": "困ったとき、情報はもうあります。足りないのは、どれを開くかと、開いた先で、読めない、頼めないことです。",
+"ends": [
+2.96,
+8.48
+]
+},
+"tax": {
+"dur": 12.32,
+"words": [
+{
+"text": "ド",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "ン",
+"type": "word",
+"start": 0.16,
+"end": 0.32
+},
+{
+"text": "キ",
+"type": "word",
+"start": 0.32,
+"end": 0.48
+},
+{
+"text": "で",
+"type": "word",
+"start": 0.48,
+"end": 0.72
+},
+{
+"text": "税",
+"type": "word",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "金",
+"type": "word",
+"start": 0.88,
+"end": 1.04
+},
+{
+"text": "を",
+"type": "word",
+"start": 1.04,
+"end": 1.2
+},
+{
+"text": "取",
+"type": "word",
+"start": 1.2,
+"end": 1.28
+},
+{
+"text": "ら",
+"type": "word",
+"start": 1.28,
+"end": 1.413
+},
+{
+"text": "れ",
+"type": "word",
+"start": 1.413,
+"end": 1.547
+},
+{
+"text": "た。",
+"type": "word",
+"start": 1.547,
+"end": 2.4
+},
+{
+"text": "そ",
+"type": "word",
+"start": 2.4,
+"end": 2.533
+},
+{
+"text": "ん",
+"type": "word",
+"start": 2.533,
+"end": 2.667
+},
+{
+"text": "な",
+"type": "word",
+"start": 2.667,
+"end": 2.8
+},
+{
+"text": "英",
+"type": "word",
+"start": 2.8,
+"end": 2.88
+},
+{
+"text": "語",
+"type": "word",
+"start": 2.88,
+"end": 2.96
+},
+{
+"text": "の",
+"type": "word",
+"start": 2.96,
+"end": 3.04
+},
+{
+"text": "一",
+"type": "word",
+"start": 3.04,
+"end": 3.36
+},
+{
+"text": "行",
+"type": "word",
+"start": 3.36,
+"end": 3.44
+},
+{
+"text": "か",
+"type": "word",
+"start": 3.44,
+"end": 3.68
+},
+{
+"text": "ら、",
+"type": "word",
+"start": 3.68,
+"end": 4
+},
+{
+"text": "開",
+"type": "word",
+"start": 4,
+"end": 4.24
+},
+{
+"text": "く",
+"type": "word",
+"start": 4.24,
+"end": 4.44
+},
+{
+"text": "べ",
+"type": "word",
+"start": 4.44,
+"end": 4.54
+},
+{
+"text": "き",
+"type": "word",
+"start": 4.54,
+"end": 4.64
+},
+{
+"text": "公",
+"type": "word",
+"start": 4.64,
+"end": 4.8
+},
+{
+"text": "式",
+"type": "word",
+"start": 4.8,
+"end": 4.96
+},
+{
+"text": "サー",
+"type": "word",
+"start": 4.96,
+"end": 5.2
+},
+{
+"text": "ビ",
+"type": "word",
+"start": 5.2,
+"end": 5.32
+},
+{
+"text": "ス",
+"type": "word",
+"start": 5.32,
+"end": 5.44
+},
+{
+"text": "を",
+"type": "word",
+"start": 5.44,
+"end": 5.68
+},
+{
+"text": "一",
+"type": "word",
+"start": 5.68,
+"end": 5.8
+},
+{
+"text": "つ",
+"type": "word",
+"start": 5.8,
+"end": 5.92
+},
+{
+"text": "に",
+"type": "word",
+"start": 5.92,
+"end": 6
+},
+{
+"text": "決",
+"type": "word",
+"start": 6,
+"end": 6.12
+},
+{
+"text": "め",
+"type": "word",
+"start": 6.12,
+"end": 6.24
+},
+{
+"text": "ま",
+"type": "word",
+"start": 6.24,
+"end": 6.36
+},
+{
+"text": "す。",
+"type": "word",
+"start": 6.36,
+"end": 7.44
+},
+{
+"text": "2026",
+"type": "word",
+"start": 7.44,
+"end": 8.32
+},
+{
+"text": "年",
+"type": "word",
+"start": 8.32,
+"end": 8.56
+},
+{
+"text": "11",
+"type": "word",
+"start": 8.56,
+"end": 8.96
+},
+{
+"text": "月",
+"type": "word",
+"start": 8.96,
+"end": 9.04
+},
+{
+"text": "か",
+"type": "word",
+"start": 9.04,
+"end": 9.28
+},
+{
+"text": "ら、",
+"type": "word",
+"start": 9.28,
+"end": 9.68
+},
+{
+"text": "免",
+"type": "word",
+"start": 9.68,
+"end": 9.88
+},
+{
+"text": "税",
+"type": "word",
+"start": 9.88,
+"end": 10.08
+},
+{
+"text": "は、",
+"type": "word",
+"start": 10.08,
+"end": 10.48
+},
+{
+"text": "あ",
+"type": "word",
+"start": 10.48,
+"end": 10.64
+},
+{
+"text": "と",
+"type": "word",
+"start": 10.64,
+"end": 10.8
+},
+{
+"text": "で",
+"type": "word",
+"start": 10.8,
+"end": 10.96
+},
+{
+"text": "返",
+"type": "word",
+"start": 10.96,
+"end": 11.2
+},
+{
+"text": "金",
+"type": "word",
+"start": 11.2,
+"end": 11.36
+},
+{
+"text": "に",
+"type": "word",
+"start": 11.36,
+"end": 11.44
+},
+{
+"text": "変",
+"type": "word",
+"start": 11.44,
+"end": 11.52
+},
+{
+"text": "わ",
+"type": "word",
+"start": 11.52,
+"end": 11.6
+},
+{
+"text": "り",
+"type": "word",
+"start": 11.6,
+"end": 11.68
+},
+{
+"text": "ま",
+"type": "word",
+"start": 11.68,
+"end": 11.813
+},
+{
+"text": "し",
+"type": "word",
+"start": 11.813,
+"end": 11.947
+},
+{
+"text": "た。",
+"type": "word",
+"start": 11.947,
+"end": 12.4
+}
+],
+"text": "ドンキで税金を取られた。そんな英語の一行から、開くべき公式サービスを一つに決めます。2026年11月から、免税は、あとで返金に変わりました。",
+"ends": [
+2.4,
+7.44,
+12.4
+]
+},
+"sos": {
+"dur": 4.8,
+"words": [
+{
+"text": "命",
+"type": "word",
+"start": 0,
+"end": 0.4
+},
+{
+"text": "に",
+"type": "word",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "関",
+"type": "word",
+"start": 0.56,
+"end": 0.72
+},
+{
+"text": "わ",
+"type": "word",
+"start": 0.72,
+"end": 0.8
+},
+{
+"text": "る",
+"type": "word",
+"start": 0.8,
+"end": 0.88
+},
+{
+"text": "言",
+"type": "word",
+"start": 0.88,
+"end": 1.12
+},
+{
+"text": "葉",
+"type": "word",
+"start": 1.12,
+"end": 1.2
+},
+{
+"text": "に",
+"type": "word",
+"start": 1.2,
+"end": 1.48
+},
+{
+"text": "は、",
+"type": "word",
+"start": 1.48,
+"end": 1.84
+},
+{
+"text": "AI",
+"type": "word",
+"start": 1.84,
+"end": 2.32
+},
+{
+"text": "を",
+"type": "word",
+"start": 2.32,
+"end": 2.4
+},
+{
+"text": "待",
+"type": "word",
+"start": 2.4,
+"end": 2.48
+},
+{
+"text": "た",
+"type": "word",
+"start": 2.48,
+"end": 2.56
+},
+{
+"text": "ず",
+"type": "word",
+"start": 2.56,
+"end": 2.8
+},
+{
+"text": "に、",
+"type": "word",
+"start": 2.8,
+"end": 3.2
+},
+{
+"text": "い",
+"type": "word",
+"start": 3.2,
+"end": 3.28
+},
+{
+"text": "ち",
+"type": "word",
+"start": 3.28,
+"end": 3.36
+},
+{
+"text": "い",
+"type": "word",
+"start": 3.36,
+"end": 3.48
+},
+{
+"text": "ち",
+"type": "word",
+"start": 3.48,
+"end": 3.6
+},
+{
+"text": "きゅ",
+"type": "word",
+"start": 3.6,
+"end": 3.76
+},
+{
+"text": "う",
+"type": "word",
+"start": 3.76,
+"end": 3.84
+},
+{
+"text": "番",
+"type": "word",
+"start": 3.84,
+"end": 3.92
+},
+{
+"text": "を",
+"type": "word",
+"start": 3.92,
+"end": 4.08
+},
+{
+"text": "出",
+"type": "word",
+"start": 4.08,
+"end": 4.16
+},
+{
+"text": "し",
+"type": "word",
+"start": 4.16,
+"end": 4.293
+},
+{
+"text": "ま",
+"type": "word",
+"start": 4.293,
+"end": 4.427
+},
+{
+"text": "す。",
+"type": "word",
+"start": 4.427,
+"end": 4.88
+}
+],
+"text": "命に関わる言葉には、AIを待たずに、いちいちきゅう番を出します。",
+"ends": [
+4.88
+]
+},
+"trash": {
+"dur": 8.64,
+"words": [
+{
+"text": "つ",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "な",
+"type": "word",
+"start": 0.16,
+"end": 0.24
+},
+{
+"text": "い",
+"type": "word",
+"start": 0.24,
+"end": 0.32
+},
+{
+"text": "だ",
+"type": "word",
+"start": 0.32,
+"end": 0.56
+},
+{
+"text": "先",
+"type": "word",
+"start": 0.56,
+"end": 0.72
+},
+{
+"text": "ま",
+"type": "word",
+"start": 0.72,
+"end": 0.84
+},
+{
+"text": "で",
+"type": "word",
+"start": 0.84,
+"end": 0.96
+},
+{
+"text": "手",
+"type": "word",
+"start": 0.96,
+"end": 1.04
+},
+{
+"text": "伝",
+"type": "word",
+"start": 1.04,
+"end": 1.28
+},
+{
+"text": "い",
+"type": "word",
+"start": 1.28,
+"end": 1.413
+},
+{
+"text": "ま",
+"type": "word",
+"start": 1.413,
+"end": 1.547
+},
+{
+"text": "す。",
+"type": "word",
+"start": 1.547,
+"end": 2.24
+},
+{
+"text": "ゴ",
+"type": "word",
+"start": 2.24,
+"end": 2.32
+},
+{
+"text": "ミ",
+"type": "word",
+"start": 2.32,
+"end": 2.4
+},
+{
+"text": "箱",
+"type": "word",
+"start": 2.4,
+"end": 2.72
+},
+{
+"text": "は、",
+"type": "word",
+"start": 2.72,
+"end": 3.32
+},
+{
+"text": "近",
+"type": "word",
+"start": 3.32,
+"end": 3.42
+},
+{
+"text": "く",
+"type": "word",
+"start": 3.42,
+"end": 3.52
+},
+{
+"text": "の",
+"type": "word",
+"start": 3.52,
+"end": 3.6
+},
+{
+"text": "ゴ",
+"type": "word",
+"start": 3.6,
+"end": 3.76
+},
+{
+"text": "ミ",
+"type": "word",
+"start": 3.76,
+"end": 3.84
+},
+{
+"text": "箱",
+"type": "word",
+"start": 3.84,
+"end": 4.16
+},
+{
+"text": "と",
+"type": "word",
+"start": 4.16,
+"end": 4.32
+},
+{
+"text": "コ",
+"type": "word",
+"start": 4.32,
+"end": 4.44
+},
+{
+"text": "ン",
+"type": "word",
+"start": 4.44,
+"end": 4.56
+},
+{
+"text": "ビ",
+"type": "word",
+"start": 4.56,
+"end": 4.64
+},
+{
+"text": "ニ",
+"type": "word",
+"start": 4.64,
+"end": 4.8
+},
+{
+"text": "を",
+"type": "word",
+"start": 4.8,
+"end": 4.96
+},
+{
+"text": "距",
+"type": "word",
+"start": 4.96,
+"end": 5.12
+},
+{
+"text": "離",
+"type": "word",
+"start": 5.12,
+"end": 5.28
+},
+{
+"text": "順",
+"type": "word",
+"start": 5.28,
+"end": 5.52
+},
+{
+"text": "に。",
+"type": "word",
+"start": 5.52,
+"end": 6.24
+},
+{
+"text": "分",
+"type": "word",
+"start": 6.24,
+"end": 6.48
+},
+{
+"text": "別",
+"type": "word",
+"start": 6.48,
+"end": 6.72
+},
+{
+"text": "の",
+"type": "word",
+"start": 6.72,
+"end": 6.8
+},
+{
+"text": "漢",
+"type": "word",
+"start": 6.8,
+"end": 6.96
+},
+{
+"text": "字",
+"type": "word",
+"start": 6.96,
+"end": 7.12
+},
+{
+"text": "も、",
+"type": "word",
+"start": 7.12,
+"end": 7.56
+},
+{
+"text": "そ",
+"type": "word",
+"start": 7.56,
+"end": 7.62
+},
+{
+"text": "の",
+"type": "word",
+"start": 7.62,
+"end": 7.68
+},
+{
+"text": "場",
+"type": "word",
+"start": 7.68,
+"end": 7.84
+},
+{
+"text": "で",
+"type": "word",
+"start": 7.84,
+"end": 7.92
+},
+{
+"text": "読",
+"type": "word",
+"start": 7.92,
+"end": 8
+},
+{
+"text": "め",
+"type": "word",
+"start": 8,
+"end": 8.08
+},
+{
+"text": "ま",
+"type": "word",
+"start": 8.08,
+"end": 8.24
+},
+{
+"text": "す。",
+"type": "word",
+"start": 8.24,
+"end": 8.72
+}
+],
+"text": "つないだ先まで手伝います。ゴミ箱は、近くのゴミ箱とコンビニを距離順に。分別の漢字も、その場で読めます。",
+"ends": [
+2.24,
+6.24,
+8.72
+]
+},
+"toilet": {
+"dur": 5.2,
+"words": [
+{
+"text": "ト",
+"type": "word",
+"start": 0,
+"end": 0.267
+},
+{
+"text": "イ",
+"type": "word",
+"start": 0.267,
+"end": 0.333
+},
+{
+"text": "レ",
+"type": "word",
+"start": 0.333,
+"end": 0.4
+},
+{
+"text": "は",
+"type": "word",
+"start": 0.4,
+"end": 0.72
+},
+{
+"text": "専",
+"type": "word",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "用",
+"type": "word",
+"start": 0.88,
+"end": 1.04
+},
+{
+"text": "ア",
+"type": "word",
+"start": 1.04,
+"end": 1.173
+},
+{
+"text": "プ",
+"type": "word",
+"start": 1.173,
+"end": 1.307
+},
+{
+"text": "リ",
+"type": "word",
+"start": 1.307,
+"end": 1.44
+},
+{
+"text": "へ。",
+"type": "word",
+"start": 1.44,
+"end": 1.88
+},
+{
+"text": "「",
+"type": "word",
+"start": 1.88,
+"end": 2.24
+},
+{
+"text": "呼",
+"type": "word",
+"start": 2.24,
+"end": 2.4
+},
+{
+"text": "出」",
+"type": "word",
+"start": 2.4,
+"end": 3.04
+},
+{
+"text": "は、",
+"type": "word",
+"start": 3.04,
+"end": 3.52
+},
+{
+"text": "流",
+"type": "word",
+"start": 3.52,
+"end": 3.76
+},
+{
+"text": "す",
+"type": "word",
+"start": 3.76,
+"end": 3.84
+},
+{
+"text": "ボ",
+"type": "word",
+"start": 3.84,
+"end": 4
+},
+{
+"text": "タ",
+"type": "word",
+"start": 4,
+"end": 4.08
+},
+{
+"text": "ン",
+"type": "word",
+"start": 4.08,
+"end": 4.16
+},
+{
+"text": "で",
+"type": "word",
+"start": 4.16,
+"end": 4.263
+},
+{
+"text": "は",
+"type": "word",
+"start": 4.263,
+"end": 4.366
+},
+{
+"text": "あ",
+"type": "word",
+"start": 4.366,
+"end": 4.469
+},
+{
+"text": "り",
+"type": "word",
+"start": 4.469,
+"end": 4.571
+},
+{
+"text": "ま",
+"type": "word",
+"start": 4.571,
+"end": 4.674
+},
+{
+"text": "せ",
+"type": "word",
+"start": 4.674,
+"end": 4.777
+},
+{
+"text": "ん。",
+"type": "word",
+"start": 4.777,
+"end": 5.28
+}
+],
+"text": "トイレは専用アプリへ。「呼出」は、流すボタンではありません。",
+"ends": [
+1.88,
+5.28
+]
+},
+"locker": {
+"dur": 6.24,
+"words": [
+{
+"text": "コ",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "イ",
+"type": "word",
+"start": 0.16,
+"end": 0.28
+},
+{
+"text": "ン",
+"type": "word",
+"start": 0.28,
+"end": 0.4
+},
+{
+"text": "ロッ",
+"type": "word",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "カー",
+"type": "word",
+"start": 0.56,
+"end": 0.88
+},
+{
+"text": "は",
+"type": "word",
+"start": 0.88,
+"end": 1.12
+},
+{
+"text": "専",
+"type": "word",
+"start": 1.12,
+"end": 1.36
+},
+{
+"text": "用",
+"type": "word",
+"start": 1.36,
+"end": 1.6
+},
+{
+"text": "の",
+"type": "word",
+"start": 1.6,
+"end": 1.68
+},
+{
+"text": "検",
+"type": "word",
+"start": 1.68,
+"end": 1.92
+},
+{
+"text": "索",
+"type": "word",
+"start": 1.92,
+"end": 2
+},
+{
+"text": "へ。",
+"type": "word",
+"start": 2,
+"end": 2.96
+},
+{
+"text": "満",
+"type": "word",
+"start": 2.96,
+"end": 3.04
+},
+{
+"text": "杯",
+"type": "word",
+"start": 3.04,
+"end": 3.28
+},
+{
+"text": "な",
+"type": "word",
+"start": 3.28,
+"end": 3.48
+},
+{
+"text": "ら、",
+"type": "word",
+"start": 3.48,
+"end": 3.84
+},
+{
+"text": "手",
+"type": "word",
+"start": 3.84,
+"end": 4
+},
+{
+"text": "荷",
+"type": "word",
+"start": 4,
+"end": 4.16
+},
+{
+"text": "物",
+"type": "word",
+"start": 4.16,
+"end": 4.4
+},
+{
+"text": "配",
+"type": "word",
+"start": 4.4,
+"end": 4.56
+},
+{
+"text": "送",
+"type": "word",
+"start": 4.56,
+"end": 4.72
+},
+{
+"text": "と",
+"type": "word",
+"start": 4.72,
+"end": 4.88
+},
+{
+"text": "い",
+"type": "word",
+"start": 4.88,
+"end": 5.04
+},
+{
+"text": "う",
+"type": "word",
+"start": 5.04,
+"end": 5.2
+},
+{
+"text": "次",
+"type": "word",
+"start": 5.2,
+"end": 5.32
+},
+{
+"text": "の",
+"type": "word",
+"start": 5.32,
+"end": 5.44
+},
+{
+"text": "手",
+"type": "word",
+"start": 5.44,
+"end": 5.52
+},
+{
+"text": "も",
+"type": "word",
+"start": 5.52,
+"end": 5.6
+},
+{
+"text": "出",
+"type": "word",
+"start": 5.6,
+"end": 5.76
+},
+{
+"text": "し",
+"type": "word",
+"start": 5.76,
+"end": 5.867
+},
+{
+"text": "ま",
+"type": "word",
+"start": 5.867,
+"end": 5.973
+},
+{
+"text": "す。",
+"type": "word",
+"start": 5.973,
+"end": 6.32
+}
+],
+"text": "コインロッカーは専用の検索へ。満杯なら、手荷物配送という次の手も出します。",
+"ends": [
+2.96,
+6.32
+]
+},
+"laundry": {
+"dur": 6.56,
+"words": [
+{
+"text": "コ",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "イ",
+"type": "word",
+"start": 0.16,
+"end": 0.28
+},
+{
+"text": "ン",
+"type": "word",
+"start": 0.28,
+"end": 0.4
+},
+{
+"text": "ラ",
+"type": "word",
+"start": 0.4,
+"end": 0.507
+},
+{
+"text": "ン",
+"type": "word",
+"start": 0.507,
+"end": 0.613
+},
+{
+"text": "ド",
+"type": "word",
+"start": 0.613,
+"end": 0.72
+},
+{
+"text": "リー、",
+"type": "word",
+"start": 0.72,
+"end": 1.44
+},
+{
+"text": "新",
+"type": "word",
+"start": 1.44,
+"end": 1.68
+},
+{
+"text": "幹",
+"type": "word",
+"start": 1.68,
+"end": 1.84
+},
+{
+"text": "線、",
+"type": "word",
+"start": 1.84,
+"end": 2.52
+},
+{
+"text": "交",
+"type": "word",
+"start": 2.52,
+"end": 2.64
+},
+{
+"text": "番",
+"type": "word",
+"start": 2.64,
+"end": 2.8
+},
+{
+"text": "ま",
+"type": "word",
+"start": 2.8,
+"end": 2.96
+},
+{
+"text": "で。",
+"type": "word",
+"start": 2.96,
+"end": 3.76
+},
+{
+"text": "55",
+"type": "word",
+"start": 3.76,
+"end": 4.24
+},
+{
+"text": "の",
+"type": "word",
+"start": 4.24,
+"end": 4.32
+},
+{
+"text": "行",
+"type": "word",
+"start": 4.32,
+"end": 4.44
+},
+{
+"text": "き",
+"type": "word",
+"start": 4.44,
+"end": 4.56
+},
+{
+"text": "先",
+"type": "word",
+"start": 4.56,
+"end": 4.8
+},
+{
+"text": "か",
+"type": "word",
+"start": 4.8,
+"end": 5
+},
+{
+"text": "ら、",
+"type": "word",
+"start": 5,
+"end": 5.28
+},
+{
+"text": "一",
+"type": "word",
+"start": 5.28,
+"end": 5.44
+},
+{
+"text": "つ",
+"type": "word",
+"start": 5.44,
+"end": 5.6
+},
+{
+"text": "を",
+"type": "word",
+"start": 5.6,
+"end": 5.76
+},
+{
+"text": "選",
+"type": "word",
+"start": 5.76,
+"end": 5.88
+},
+{
+"text": "び",
+"type": "word",
+"start": 5.88,
+"end": 6
+},
+{
+"text": "ま",
+"type": "word",
+"start": 6,
+"end": 6.16
+},
+{
+"text": "す。",
+"type": "word",
+"start": 6.16,
+"end": 6.64
+}
+],
+"text": "コインランドリー、新幹線、交番まで。55の行き先から、一つを選びます。",
+"ends": [
+3.76,
+6.64
+]
+},
+"help": {
+"dur": 4.4,
+"words": [
+{
+"text": "ど",
+"type": "word",
+"start": 0,
+"end": 0.24
+},
+{
+"text": "れ",
+"type": "word",
+"start": 0.24,
+"end": 0.32
+},
+{
+"text": "に",
+"type": "word",
+"start": 0.32,
+"end": 0.44
+},
+{
+"text": "も",
+"type": "word",
+"start": 0.44,
+"end": 0.56
+},
+{
+"text": "当",
+"type": "word",
+"start": 0.56,
+"end": 0.68
+},
+{
+"text": "て",
+"type": "word",
+"start": 0.68,
+"end": 0.8
+},
+{
+"text": "は",
+"type": "word",
+"start": 0.8,
+"end": 0.88
+},
+{
+"text": "ま",
+"type": "word",
+"start": 0.88,
+"end": 0.96
+},
+{
+"text": "ら",
+"type": "word",
+"start": 0.96,
+"end": 1.067
+},
+{
+"text": "な",
+"type": "word",
+"start": 1.067,
+"end": 1.173
+},
+{
+"text": "い",
+"type": "word",
+"start": 1.173,
+"end": 1.28
+},
+{
+"text": "と",
+"type": "word",
+"start": 1.28,
+"end": 1.52
+},
+{
+"text": "き",
+"type": "word",
+"start": 1.52,
+"end": 1.76
+},
+{
+"text": "は、",
+"type": "word",
+"start": 1.76,
+"end": 2.08
+},
+{
+"text": "「",
+"type": "word",
+"start": 2.08,
+"end": 2.16
+},
+{
+"text": "困っ",
+"type": "word",
+"start": 2.16,
+"end": 2.448
+},
+{
+"text": "て",
+"type": "word",
+"start": 2.448,
+"end": 2.576
+},
+{
+"text": "い",
+"type": "word",
+"start": 2.576,
+"end": 2.704
+},
+{
+"text": "ま",
+"type": "word",
+"start": 2.704,
+"end": 2.832
+},
+{
+"text": "す」",
+"type": "word",
+"start": 2.832,
+"end": 3.2
+},
+{
+"text": "と",
+"type": "word",
+"start": 3.2,
+"end": 3.44
+},
+{
+"text": "見",
+"type": "word",
+"start": 3.44,
+"end": 3.6
+},
+{
+"text": "せ",
+"type": "word",
+"start": 3.6,
+"end": 3.72
+},
+{
+"text": "る",
+"type": "word",
+"start": 3.72,
+"end": 3.84
+},
+{
+"text": "だ",
+"type": "word",
+"start": 3.84,
+"end": 4
+},
+{
+"text": "け。",
+"type": "word",
+"start": 4,
+"end": 4.48
+}
+],
+"text": "どれにも当てはまらないときは、「困っています」と見せるだけ。",
+"ends": [
+4.48
+]
+},
+"allergy": {
+"dur": 7.76,
+"words": [
+{
+"text": "ア",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "レ",
+"type": "word",
+"start": 0.16,
+"end": 0.24
+},
+{
+"text": "ル",
+"type": "word",
+"start": 0.24,
+"end": 0.4
+},
+{
+"text": "ギー",
+"type": "word",
+"start": 0.4,
+"end": 0.64
+},
+{
+"text": "は",
+"type": "word",
+"start": 0.64,
+"end": 0.96
+},
+{
+"text": "28",
+"type": "word",
+"start": 0.96,
+"end": 1.6
+},
+{
+"text": "品",
+"type": "word",
+"start": 1.6,
+"end": 1.68
+},
+{
+"text": "目",
+"type": "word",
+"start": 1.68,
+"end": 1.92
+},
+{
+"text": "か",
+"type": "word",
+"start": 1.92,
+"end": 2.12
+},
+{
+"text": "ら",
+"type": "word",
+"start": 2.12,
+"end": 2.32
+},
+{
+"text": "選",
+"type": "word",
+"start": 2.32,
+"end": 2.4
+},
+{
+"text": "ぶ",
+"type": "word",
+"start": 2.4,
+"end": 2.48
+},
+{
+"text": "だ",
+"type": "word",
+"start": 2.48,
+"end": 2.64
+},
+{
+"text": "け。",
+"type": "word",
+"start": 2.64,
+"end": 3.52
+},
+{
+"text": "店",
+"type": "word",
+"start": 3.52,
+"end": 3.68
+},
+{
+"text": "員",
+"type": "word",
+"start": 3.68,
+"end": 3.92
+},
+{
+"text": "さ",
+"type": "word",
+"start": 3.92,
+"end": 4.053
+},
+{
+"text": "ん",
+"type": "word",
+"start": 4.053,
+"end": 4.187
+},
+{
+"text": "は",
+"type": "word",
+"start": 4.187,
+"end": 4.32
+},
+{
+"text": "ボ",
+"type": "word",
+"start": 4.32,
+"end": 4.48
+},
+{
+"text": "タ",
+"type": "word",
+"start": 4.48,
+"end": 4.6
+},
+{
+"text": "ン",
+"type": "word",
+"start": 4.6,
+"end": 4.72
+},
+{
+"text": "で",
+"type": "word",
+"start": 4.72,
+"end": 4.88
+},
+{
+"text": "返",
+"type": "word",
+"start": 4.88,
+"end": 4.96
+},
+{
+"text": "事",
+"type": "word",
+"start": 4.96,
+"end": 5.08
+},
+{
+"text": "を",
+"type": "word",
+"start": 5.08,
+"end": 5.2
+},
+{
+"text": "し",
+"type": "word",
+"start": 5.2,
+"end": 5.48
+},
+{
+"text": "て、",
+"type": "word",
+"start": 5.48,
+"end": 5.84
+},
+{
+"text": "旅",
+"type": "word",
+"start": 5.84,
+"end": 6
+},
+{
+"text": "行",
+"type": "word",
+"start": 6,
+"end": 6.16
+},
+{
+"text": "者",
+"type": "word",
+"start": 6.16,
+"end": 6.24
+},
+{
+"text": "に",
+"type": "word",
+"start": 6.24,
+"end": 6.48
+},
+{
+"text": "は",
+"type": "word",
+"start": 6.48,
+"end": 6.72
+},
+{
+"text": "英",
+"type": "word",
+"start": 6.72,
+"end": 6.8
+},
+{
+"text": "語",
+"type": "word",
+"start": 6.8,
+"end": 6.96
+},
+{
+"text": "で",
+"type": "word",
+"start": 6.96,
+"end": 7.08
+},
+{
+"text": "届",
+"type": "word",
+"start": 7.08,
+"end": 7.2
+},
+{
+"text": "き",
+"type": "word",
+"start": 7.2,
+"end": 7.333
+},
+{
+"text": "ま",
+"type": "word",
+"start": 7.333,
+"end": 7.467
+},
+{
+"text": "す。",
+"type": "word",
+"start": 7.467,
+"end": 7.84
+}
+],
+"text": "アレルギーは28品目から選ぶだけ。店員さんはボタンで返事をして、旅行者には英語で届きます。",
+"ends": [
+3.52,
+7.84
+]
+},
+"night": {
+"dur": 6.32,
+"words": [
+{
+"text": "夜",
+"type": "word",
+"start": 0,
+"end": 0.32
+},
+{
+"text": "11",
+"type": "word",
+"start": 0.32,
+"end": 0.72
+},
+{
+"text": "時",
+"type": "word",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "な",
+"type": "word",
+"start": 0.88,
+"end": 1.08
+},
+{
+"text": "ら",
+"type": "word",
+"start": 1.08,
+"end": 1.28
+},
+{
+"text": "終",
+"type": "word",
+"start": 1.28,
+"end": 1.44
+},
+{
+"text": "電",
+"type": "word",
+"start": 1.44,
+"end": 1.6
+},
+{
+"text": "の",
+"type": "word",
+"start": 1.6,
+"end": 1.76
+},
+{
+"text": "確",
+"type": "word",
+"start": 1.76,
+"end": 2
+},
+{
+"text": "認",
+"type": "word",
+"start": 2,
+"end": 2.24
+},
+{
+"text": "を、",
+"type": "word",
+"start": 2.24,
+"end": 2.88
+},
+{
+"text": "深",
+"type": "word",
+"start": 2.88,
+"end": 3.04
+},
+{
+"text": "夜",
+"type": "word",
+"start": 3.04,
+"end": 3.2
+},
+{
+"text": "な",
+"type": "word",
+"start": 3.2,
+"end": 3.36
+},
+{
+"text": "ら",
+"type": "word",
+"start": 3.36,
+"end": 3.52
+},
+{
+"text": "タ",
+"type": "word",
+"start": 3.52,
+"end": 3.6
+},
+{
+"text": "ク",
+"type": "word",
+"start": 3.6,
+"end": 3.76
+},
+{
+"text": "シー",
+"type": "word",
+"start": 3.76,
+"end": 4
+},
+{
+"text": "を。",
+"type": "word",
+"start": 4,
+"end": 4.72
+},
+{
+"text": "時",
+"type": "word",
+"start": 4.72,
+"end": 4.8
+},
+{
+"text": "刻",
+"type": "word",
+"start": 4.8,
+"end": 5.04
+},
+{
+"text": "で",
+"type": "word",
+"start": 5.04,
+"end": 5.2
+},
+{
+"text": "先",
+"type": "word",
+"start": 5.2,
+"end": 5.44
+},
+{
+"text": "回",
+"type": "word",
+"start": 5.44,
+"end": 5.6
+},
+{
+"text": "り",
+"type": "word",
+"start": 5.6,
+"end": 5.68
+},
+{
+"text": "し",
+"type": "word",
+"start": 5.68,
+"end": 5.813
+},
+{
+"text": "ま",
+"type": "word",
+"start": 5.813,
+"end": 5.947
+},
+{
+"text": "す。",
+"type": "word",
+"start": 5.947,
+"end": 6.4
+}
+],
+"text": "夜11時なら終電の確認を、深夜ならタクシーを。時刻で先回りします。",
+"ends": [
+4.72,
+6.4
+]
+},
+"mycards": {
+"dur": 5.12,
+"words": [
+{
+"text": "ホ",
+"type": "word",
+"start": 0,
+"end": 0.267
+},
+{
+"text": "テ",
+"type": "word",
+"start": 0.267,
+"end": 0.333
+},
+{
+"text": "ル",
+"type": "word",
+"start": 0.333,
+"end": 0.4
+},
+{
+"text": "の",
+"type": "word",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "住",
+"type": "word",
+"start": 0.56,
+"end": 0.72
+},
+{
+"text": "所",
+"type": "word",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "は",
+"type": "word",
+"start": 0.88,
+"end": 1.2
+},
+{
+"text": "一",
+"type": "word",
+"start": 1.2,
+"end": 1.4
+},
+{
+"text": "度",
+"type": "word",
+"start": 1.4,
+"end": 1.6
+},
+{
+"text": "入",
+"type": "word",
+"start": 1.6,
+"end": 1.68
+},
+{
+"text": "れ",
+"type": "word",
+"start": 1.68,
+"end": 1.76
+},
+{
+"text": "る",
+"type": "word",
+"start": 1.76,
+"end": 1.92
+},
+{
+"text": "だ",
+"type": "word",
+"start": 1.92,
+"end": 2.36
+},
+{
+"text": "け。",
+"type": "word",
+"start": 2.36,
+"end": 2.88
+},
+{
+"text": "タ",
+"type": "word",
+"start": 2.88,
+"end": 2.96
+},
+{
+"text": "ク",
+"type": "word",
+"start": 2.96,
+"end": 3.12
+},
+{
+"text": "シー",
+"type": "word",
+"start": 3.12,
+"end": 3.28
+},
+{
+"text": "で",
+"type": "word",
+"start": 3.28,
+"end": 3.48
+},
+{
+"text": "は",
+"type": "word",
+"start": 3.48,
+"end": 3.68
+},
+{
+"text": "1",
+"type": "word",
+"start": 3.68,
+"end": 3.92
+},
+{
+"text": "タッ",
+"type": "word",
+"start": 3.92,
+"end": 4.16
+},
+{
+"text": "プ",
+"type": "word",
+"start": 4.16,
+"end": 4.24
+},
+{
+"text": "で",
+"type": "word",
+"start": 4.24,
+"end": 4.32
+},
+{
+"text": "見",
+"type": "word",
+"start": 4.32,
+"end": 4.4
+},
+{
+"text": "せ",
+"type": "word",
+"start": 4.4,
+"end": 4.48
+},
+{
+"text": "ら",
+"type": "word",
+"start": 4.48,
+"end": 4.6
+},
+{
+"text": "れ",
+"type": "word",
+"start": 4.6,
+"end": 4.72
+},
+{
+"text": "ま",
+"type": "word",
+"start": 4.72,
+"end": 4.84
+},
+{
+"text": "す。",
+"type": "word",
+"start": 4.84,
+"end": 5.2
+}
+],
+"text": "ホテルの住所は一度入れるだけ。タクシーでは1タップで見せられます。",
+"ends": [
+2.88,
+5.2
+]
+},
+"leaving": {
+"dur": 4,
+"words": [
+{
+"text": "出",
+"type": "word",
+"start": 0,
+"end": 0.36
+},
+{
+"text": "国",
+"type": "word",
+"start": 0.36,
+"end": 0.48
+},
+{
+"text": "の",
+"type": "word",
+"start": 0.48,
+"end": 0.64
+},
+{
+"text": "前",
+"type": "word",
+"start": 0.64,
+"end": 0.8
+},
+{
+"text": "に",
+"type": "word",
+"start": 0.8,
+"end": 1.04
+},
+{
+"text": "は、",
+"type": "word",
+"start": 1.04,
+"end": 1.44
+},
+{
+"text": "免",
+"type": "word",
+"start": 1.44,
+"end": 1.64
+},
+{
+"text": "税",
+"type": "word",
+"start": 1.64,
+"end": 1.84
+},
+{
+"text": "の",
+"type": "word",
+"start": 1.84,
+"end": 2.08
+},
+{
+"text": "90",
+"type": "word",
+"start": 2.08,
+"end": 2.48
+},
+{
+"text": "日",
+"type": "word",
+"start": 2.48,
+"end": 2.64
+},
+{
+"text": "の",
+"type": "word",
+"start": 2.64,
+"end": 2.8
+},
+{
+"text": "期",
+"type": "word",
+"start": 2.8,
+"end": 2.96
+},
+{
+"text": "限",
+"type": "word",
+"start": 2.96,
+"end": 3.12
+},
+{
+"text": "を",
+"type": "word",
+"start": 3.12,
+"end": 3.2
+},
+{
+"text": "数",
+"type": "word",
+"start": 3.2,
+"end": 3.44
+},
+{
+"text": "え",
+"type": "word",
+"start": 3.44,
+"end": 3.52
+},
+{
+"text": "ま",
+"type": "word",
+"start": 3.52,
+"end": 3.68
+},
+{
+"text": "す。",
+"type": "word",
+"start": 3.68,
+"end": 4.08
+}
+],
+"text": "出国の前には、免税の90日の期限を数えます。",
+"ends": [
+4.08
+]
+},
+"offline": {
+"dur": 5.68,
+"words": [
+{
+"text": "4",
+"type": "word",
+"start": 0,
+"end": 0.32
+},
+{
+"text": "つ",
+"type": "word",
+"start": 0.32,
+"end": 0.44
+},
+{
+"text": "の",
+"type": "word",
+"start": 0.44,
+"end": 0.56
+},
+{
+"text": "言",
+"type": "word",
+"start": 0.56,
+"end": 0.72
+},
+{
+"text": "語",
+"type": "word",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "で。",
+"type": "word",
+"start": 0.88,
+"end": 1.76
+},
+{
+"text": "電",
+"type": "word",
+"start": 1.76,
+"end": 1.92
+},
+{
+"text": "波",
+"type": "word",
+"start": 1.92,
+"end": 2.08
+},
+{
+"text": "が",
+"type": "word",
+"start": 2.08,
+"end": 2.16
+},
+{
+"text": "な",
+"type": "word",
+"start": 2.16,
+"end": 2.34
+},
+{
+"text": "く",
+"type": "word",
+"start": 2.34,
+"end": 2.52
+},
+{
+"text": "て",
+"type": "word",
+"start": 2.52,
+"end": 2.7
+},
+{
+"text": "も、",
+"type": "word",
+"start": 2.7,
+"end": 2.96
+},
+{
+"text": "SOS",
+"type": "word",
+"start": 2.96,
+"end": 3.68
+},
+{
+"text": "と",
+"type": "word",
+"start": 3.68,
+"end": 3.84
+},
+{
+"text": "す",
+"type": "word",
+"start": 3.84,
+"end": 3.947
+},
+{
+"text": "べ",
+"type": "word",
+"start": 3.947,
+"end": 4.053
+},
+{
+"text": "て",
+"type": "word",
+"start": 4.053,
+"end": 4.16
+},
+{
+"text": "の",
+"type": "word",
+"start": 4.16,
+"end": 4.32
+},
+{
+"text": "カー",
+"type": "word",
+"start": 4.32,
+"end": 4.533
+},
+{
+"text": "ド",
+"type": "word",
+"start": 4.533,
+"end": 4.64
+},
+{
+"text": "が",
+"type": "word",
+"start": 4.64,
+"end": 4.8
+},
+{
+"text": "開",
+"type": "word",
+"start": 4.8,
+"end": 4.96
+},
+{
+"text": "き",
+"type": "word",
+"start": 4.96,
+"end": 5.093
+},
+{
+"text": "ま",
+"type": "word",
+"start": 5.093,
+"end": 5.227
+},
+{
+"text": "す。",
+"type": "word",
+"start": 5.227,
+"end": 5.76
+}
+],
+"text": "4つの言語で。電波がなくても、SOSとすべてのカードが開きます。",
+"ends": [
+1.76,
+5.76
+]
+},
+"install": {
+"dur": 3.52,
+"words": [
+{
+"text": "ホー",
+"type": "word",
+"start": 0,
+"end": 0.267
+},
+{
+"text": "ム",
+"type": "word",
+"start": 0.267,
+"end": 0.32
+},
+{
+"text": "画",
+"type": "word",
+"start": 0.32,
+"end": 0.48
+},
+{
+"text": "面",
+"type": "word",
+"start": 0.48,
+"end": 0.64
+},
+{
+"text": "に",
+"type": "word",
+"start": 0.64,
+"end": 0.8
+},
+{
+"text": "追",
+"type": "word",
+"start": 0.8,
+"end": 0.96
+},
+{
+"text": "加",
+"type": "word",
+"start": 0.96,
+"end": 1.12
+},
+{
+"text": "す",
+"type": "word",
+"start": 1.12,
+"end": 1.28
+},
+{
+"text": "れ",
+"type": "word",
+"start": 1.28,
+"end": 1.44
+},
+{
+"text": "ば、",
+"type": "word",
+"start": 1.44,
+"end": 1.68
+},
+{
+"text": "い",
+"type": "word",
+"start": 1.68,
+"end": 1.8
+},
+{
+"text": "つ",
+"type": "word",
+"start": 1.8,
+"end": 1.92
+},
+{
+"text": "で",
+"type": "word",
+"start": 1.92,
+"end": 2.08
+},
+{
+"text": "も",
+"type": "word",
+"start": 2.08,
+"end": 2.24
+},
+{
+"text": "一",
+"type": "word",
+"start": 2.24,
+"end": 2.4
+},
+{
+"text": "瞬",
+"type": "word",
+"start": 2.4,
+"end": 2.56
+},
+{
+"text": "で",
+"type": "word",
+"start": 2.56,
+"end": 2.72
+},
+{
+"text": "開",
+"type": "word",
+"start": 2.72,
+"end": 2.88
+},
+{
+"text": "け",
+"type": "word",
+"start": 2.88,
+"end": 2.96
+},
+{
+"text": "ま",
+"type": "word",
+"start": 2.96,
+"end": 3.12
+},
+{
+"text": "す。",
+"type": "word",
+"start": 3.12,
+"end": 3.6
+}
+],
+"text": "ホーム画面に追加すれば、いつでも一瞬で開けます。",
+"ends": [
+3.6
+]
+},
+"tech": {
+"dur": 13.92,
+"words": [
+{
+"text": "答",
+"type": "word",
+"start": 0,
+"end": 0.3
+},
+{
+"text": "え",
+"type": "word",
+"start": 0.3,
+"end": 0.4
+},
+{
+"text": "を",
+"type": "word",
+"start": 0.4,
+"end": 0.533
+},
+{
+"text": "選",
+"type": "word",
+"start": 0.533,
+"end": 0.667
+},
+{
+"text": "ぶ",
+"type": "word",
+"start": 0.667,
+"end": 0.8
+},
+{
+"text": "の",
+"type": "word",
+"start": 0.8,
+"end": 1.08
+},
+{
+"text": "は、",
+"type": "word",
+"start": 1.08,
+"end": 1.4
+},
+{
+"text": "ア",
+"type": "word",
+"start": 1.4,
+"end": 1.44
+},
+{
+"text": "ダ",
+"type": "word",
+"start": 1.44,
+"end": 1.6
+},
+{
+"text": "プ",
+"type": "word",
+"start": 1.6,
+"end": 1.68
+},
+{
+"text": "ショ",
+"type": "word",
+"start": 1.68,
+"end": 1.84
+},
+{
+"text": "ン",
+"type": "word",
+"start": 1.84,
+"end": 1.92
+},
+{
+"text": "で",
+"type": "word",
+"start": 1.92,
+"end": 2
+},
+{
+"text": "学",
+"type": "word",
+"start": 2,
+"end": 2.24
+},
+{
+"text": "習",
+"type": "word",
+"start": 2.24,
+"end": 2.4
+},
+{
+"text": "し",
+"type": "word",
+"start": 2.4,
+"end": 2.6
+},
+{
+"text": "た",
+"type": "word",
+"start": 2.6,
+"end": 2.8
+},
+{
+"text": "小",
+"type": "word",
+"start": 2.8,
+"end": 2.96
+},
+{
+"text": "さ",
+"type": "word",
+"start": 2.96,
+"end": 3.12
+},
+{
+"text": "な",
+"type": "word",
+"start": 3.12,
+"end": 3.28
+},
+{
+"text": "モ",
+"type": "word",
+"start": 3.28,
+"end": 3.387
+},
+{
+"text": "デ",
+"type": "word",
+"start": 3.387,
+"end": 3.493
+},
+{
+"text": "ル。",
+"type": "word",
+"start": 3.493,
+"end": 4.24
+},
+{
+"text": "正",
+"type": "word",
+"start": 4.24,
+"end": 4.4
+},
+{
+"text": "解",
+"type": "word",
+"start": 4.4,
+"end": 4.56
+},
+{
+"text": "率",
+"type": "word",
+"start": 4.56,
+"end": 4.8
+},
+{
+"text": "は",
+"type": "word",
+"start": 4.8,
+"end": 5.2
+},
+{
+"text": "69",
+"type": "word",
+"start": 5.2,
+"end": 5.92
+},
+{
+"text": "パー",
+"type": "word",
+"start": 5.92,
+"end": 6.08
+},
+{
+"text": "セ",
+"type": "word",
+"start": 6.08,
+"end": 6.16
+},
+{
+"text": "ン",
+"type": "word",
+"start": 6.16,
+"end": 6.28
+},
+{
+"text": "ト",
+"type": "word",
+"start": 6.28,
+"end": 6.4
+},
+{
+"text": "か",
+"type": "word",
+"start": 6.4,
+"end": 6.56
+},
+{
+"text": "ら",
+"type": "word",
+"start": 6.56,
+"end": 6.72
+},
+{
+"text": "93",
+"type": "word",
+"start": 6.72,
+"end": 7.44
+},
+{
+"text": "パー",
+"type": "word",
+"start": 7.44,
+"end": 7.6
+},
+{
+"text": "セ",
+"type": "word",
+"start": 7.6,
+"end": 7.68
+},
+{
+"text": "ン",
+"type": "word",
+"start": 7.68,
+"end": 7.8
+},
+{
+"text": "ト",
+"type": "word",
+"start": 7.8,
+"end": 7.92
+},
+{
+"text": "に。",
+"type": "word",
+"start": 7.92,
+"end": 8.64
+},
+{
+"text": "緊",
+"type": "word",
+"start": 8.64,
+"end": 8.8
+},
+{
+"text": "急",
+"type": "word",
+"start": 8.8,
+"end": 9.04
+},
+{
+"text": "は",
+"type": "word",
+"start": 9.04,
+"end": 9.44
+},
+{
+"text": "10",
+"type": "word",
+"start": 9.44,
+"end": 9.92
+},
+{
+"text": "件",
+"type": "word",
+"start": 9.92,
+"end": 10
+},
+{
+"text": "中",
+"type": "word",
+"start": 10,
+"end": 10.08
+},
+{
+"text": "10",
+"type": "word",
+"start": 10.08,
+"end": 10.56
+},
+{
+"text": "件。",
+"type": "word",
+"start": 10.56,
+"end": 11.2
+},
+{
+"text": "ノー",
+"type": "word",
+"start": 11.2,
+"end": 11.36
+},
+{
+"text": "ト",
+"type": "word",
+"start": 11.36,
+"end": 11.44
+},
+{
+"text": "パ",
+"type": "word",
+"start": 11.44,
+"end": 11.56
+},
+{
+"text": "ソ",
+"type": "word",
+"start": 11.56,
+"end": 11.68
+},
+{
+"text": "コ",
+"type": "word",
+"start": 11.68,
+"end": 11.8
+},
+{
+"text": "ン",
+"type": "word",
+"start": 11.8,
+"end": 11.92
+},
+{
+"text": "で、",
+"type": "word",
+"start": 11.92,
+"end": 12.48
+},
+{
+"text": "1.2",
+"type": "word",
+"start": 12.48,
+"end": 12.88
+},
+{
+"text": "秒",
+"type": "word",
+"start": 12.88,
+"end": 13.04
+},
+{
+"text": "で",
+"type": "word",
+"start": 13.04,
+"end": 13.2
+},
+{
+"text": "答",
+"type": "word",
+"start": 13.2,
+"end": 13.32
+},
+{
+"text": "え",
+"type": "word",
+"start": 13.32,
+"end": 13.44
+},
+{
+"text": "ま",
+"type": "word",
+"start": 13.44,
+"end": 13.6
+},
+{
+"text": "す。",
+"type": "word",
+"start": 13.6,
+"end": 14
+}
+],
+"text": "答えを選ぶのは、アダプションで学習した小さなモデル。正解率は69パーセントから93パーセントに。緊急は10件中10件。ノートパソコンで、1.2秒で答えます。",
+"ends": [
+4.24,
+8.64,
+11.2,
+14
+]
+},
+"end": {
+"dur": 5.6,
+"words": [
+{
+"text": "日",
+"type": "word",
+"start": 0,
+"end": 0.36
+},
+{
+"text": "本",
+"type": "word",
+"start": 0.36,
+"end": 0.48
+},
+{
+"text": "で",
+"type": "word",
+"start": 0.48,
+"end": 0.56
+},
+{
+"text": "困っ",
+"type": "word",
+"start": 0.56,
+"end": 0.933
+},
+{
+"text": "た",
+"type": "word",
+"start": 0.933,
+"end": 1.147
+},
+{
+"text": "ら、",
+"type": "word",
+"start": 1.147,
+"end": 1.48
+},
+{
+"text": "コ",
+"type": "word",
+"start": 1.48,
+"end": 1.6
+},
+{
+"text": "マッ",
+"type": "word",
+"start": 1.6,
+"end": 1.92
+},
+{
+"text": "タ。",
+"type": "word",
+"start": 1.92,
+"end": 2.72
+},
+{
+"text": "い",
+"type": "word",
+"start": 2.72,
+"end": 2.92
+},
+{
+"text": "ま、",
+"type": "word",
+"start": 2.92,
+"end": 3.2
+},
+{
+"text": "こ",
+"type": "word",
+"start": 3.2,
+"end": 3.32
+},
+{
+"text": "の",
+"type": "word",
+"start": 3.32,
+"end": 3.44
+},
+{
+"text": "QR",
+"type": "word",
+"start": 3.44,
+"end": 3.92
+},
+{
+"text": "コー",
+"type": "word",
+"start": 3.92,
+"end": 4.08
+},
+{
+"text": "ド",
+"type": "word",
+"start": 4.08,
+"end": 4.16
+},
+{
+"text": "か",
+"type": "word",
+"start": 4.16,
+"end": 4.28
+},
+{
+"text": "ら",
+"type": "word",
+"start": 4.28,
+"end": 4.4
+},
+{
+"text": "触っ",
+"type": "word",
+"start": 4.4,
+"end": 4.64
+},
+{
+"text": "て",
+"type": "word",
+"start": 4.64,
+"end": 4.72
+},
+{
+"text": "み",
+"type": "word",
+"start": 4.72,
+"end": 4.84
+},
+{
+"text": "て",
+"type": "word",
+"start": 4.84,
+"end": 4.96
+},
+{
+"text": "く",
+"type": "word",
+"start": 4.96,
+"end": 5.06
+},
+{
+"text": "だ",
+"type": "word",
+"start": 5.06,
+"end": 5.16
+},
+{
+"text": "さ",
+"type": "word",
+"start": 5.16,
+"end": 5.26
+},
+{
+"text": "い。",
+"type": "word",
+"start": 5.26,
+"end": 5.68
+}
+],
+"text": "日本で困ったら、コマッタ。いま、このQRコードから触ってみてください。",
+"ends": [
+2.72,
+5.68
+]
+}
+}

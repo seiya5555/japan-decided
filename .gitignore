@@ -21,3 +21,8 @@ docs/video/build/seg*.mp4
 docs/video/build/p*_*.png
 docs/video/build/*.txt
 docs/video/build/panels.json
+docs/video/pitch/raw-*/
+docs/video/pitch/seg_*.mp4
+docs/video/pitch/p_*.png
+docs/video/pitch/*.txt
+docs/video/pitch/panels.json
