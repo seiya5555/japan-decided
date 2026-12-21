@@ -9,7 +9,7 @@ import { hue } from "@/lib/theme";
 import { catalogById } from "@/lib/catalog";
 import { PLAN_B, SIGNS } from "@/lib/signs";
 import { NEXT_STEPS } from "@/lib/next";
-import { speak, SPEAK_MSG, useStore } from "@/lib/client";
+import { speak, SPEAK_MSG, useIsAndroid, useStore } from "@/lib/client";
 import { ArrowRight, Bookmark, CATEGORY_ICON, Expand, External, Phone, Share, Speaker } from "./Icons";
 import { ShowSheet } from "./ShowSheet";
 import { NearbyBins } from "./NearbyBins";
@@ -57,6 +57,12 @@ function Overline({ children, className = "" }: { children: React.ReactNode; cla
 }
 
 export function Card({ item, say, meta, onNotThis, h1 }: { item: CatalogItem; say?: string; meta?: CardMeta; onNotThis?: () => void; h1?: boolean }) {
+  // The iPhone-only app can't open on Android: lead with the alt link (Google Maps) there instead.
+  const android = useIsAndroid();
+  const appOnly = item.source.includes("App Store") && !!item.alt_url;
+  const main = android && appOnly ? { url: item.alt_url!, source: item.alt_source ?? "Map" } : { url: item.url, source: item.source };
+  const firstStep = android && appOnly ? `Open ${main.source} to find the nearest one.` : item.first_step;
+  const second = android && appOnly ? null : item.alt_url ? { url: item.alt_url, source: item.alt_source } : null;
   const Title = h1 ? "h1" : "h2";
   const [showing, setShowing] = useState(false);
   const [shared, setShared] = useState(false);
@@ -155,7 +161,7 @@ export function Card({ item, say, meta, onNotThis, h1 }: { item: CatalogItem; sa
           <Overline className="text-stone-400">What to do</Overline>
           <div className="mt-2 flex gap-3">
             <span className="tnum flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink text-sm font-bold text-white">1</span>
-            <p className="pt-0.5 text-[16px] leading-relaxed font-medium text-ink">{item.first_step}</p>
+            <p className="pt-0.5 text-[16px] leading-relaxed font-medium text-ink">{firstStep}</p>
           </div>
           {NEXT_STEPS[item.id] ? (
             <>
@@ -220,20 +226,20 @@ export function Card({ item, say, meta, onNotThis, h1 }: { item: CatalogItem; sa
               </span>
               <span className="text-sm opacity-90">24h · English</span>
             </a>
-          ) : item.url ? (
-            <a href={item.url} target="_blank" rel="noopener noreferrer" className={`flex w-full items-center justify-between gap-3 rounded-2xl ${h.cta} px-5 py-4 text-white active:brightness-95`}>
+          ) : main.url ? (
+            <a href={main.url} target="_blank" rel="noopener noreferrer" className={`flex w-full items-center justify-between gap-3 rounded-2xl ${h.cta} px-5 py-4 text-white active:brightness-95`}>
               <span className="min-w-0">
-                <span className="block text-[11px] font-semibold tracking-wide text-white/75 uppercase">{item.source.includes("App Store") ? "Get the app · free" : MAP_SOURCES.has(item.source) ? "Open map" : "Official site"}</span>
-                <span className="block truncate font-semibold">{item.source}</span>
+                <span className="block text-[11px] font-semibold tracking-wide text-white/75 uppercase">{main.source.includes("App Store") ? "Get the app · free" : MAP_SOURCES.has(main.source) ? "Open map" : "Official site"}</span>
+                <span className="block truncate font-semibold">{main.source}</span>
               </span>
               <External size={18} className="shrink-0" />
             </a>
           ) : null}
         </div>
 
-        {item.alt_url ? (
-          <a href={item.alt_url} target="_blank" rel="noopener noreferrer" className="mt-2 flex items-center justify-between rounded-2xl px-5 py-3 text-sm font-semibold text-ink ring-1 ring-stone-200 active:bg-stone-50">
-            <span>Or open {item.alt_source}</span>
+        {second ? (
+          <a href={second.url} target="_blank" rel="noopener noreferrer" className="mt-2 flex items-center justify-between rounded-2xl px-5 py-3 text-sm font-semibold text-ink ring-1 ring-stone-200 active:bg-stone-50">
+            <span>Or open {second.source}</span>
             <External size={16} className="shrink-0 text-stone-500" />
           </a>
         ) : null}

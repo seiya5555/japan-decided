@@ -99,7 +99,7 @@ export default function HowPage() {
       </Link>
 
       <h2 className="mt-10 text-xl font-semibold text-ink">After the link</h2>
-      <p className="mt-2 text-[15px] text-stone-700">33 of 40 cards open an official or dedicated service directly. Then the card keeps helping on the spot:</p>
+      <p className="mt-2 text-[15px] text-stone-700">41 of 55 cards open an official or dedicated service directly. Then the card keeps helping on the spot:</p>
       <ul className="mt-3 divide-y divide-stone-100 overflow-hidden rounded-2xl bg-white text-[15px] ring-1 ring-stone-200">
         {[
           ["What happens next", "The steps after the first one, on 25 cards"],

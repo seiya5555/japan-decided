@@ -12,7 +12,7 @@ const SOURCE = `// Offline support: the emergency screen, saved cards and the ch
 const CACHE = "jd-__VERSION__";
 const PAGES = __PAGES__;
 
-// Install: cache every page (all 40 cards included) and the scripts/styles they load,
+// Install: cache every page (every card included) and the scripts/styles they load,
 // so any card opens with no signal even if it was never visited.
 self.addEventListener("install", (e) => {
   e.waitUntil(

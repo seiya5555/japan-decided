@@ -7,6 +7,7 @@ import { CATEGORIES, EXAMPLES, PHONE } from "@/lib/constants";
 import { nowHHMM, useStore, useVoiceInput } from "@/lib/client";
 import { ResultNudge, RightNow } from "./components/TimeNudge";
 import { EngineNotice } from "./components/EngineNotice";
+import { InstallPrompt } from "./components/InstallPrompt";
 import type { RouteResponse } from "@/lib/types";
 import { Card, CallButton, ItemRow } from "./components/Card";
 import { ArrowLeft, ArrowRight, ArrowUp, CATEGORY_ICON, Check, Clock, Info, Mic, Shield } from "./components/Icons";
@@ -203,6 +204,7 @@ export default function Home() {
       {!active ? (
         <>
           <RightNow />
+          <InstallPrompt />
           <section className="mt-7 overflow-hidden rounded-[18px] bg-white ring-1 ring-stone-200" aria-labelledby="changed">
             <div className="flex items-baseline justify-between border-b border-stone-100 px-4 pt-3.5 pb-3">
               <h2 id="changed" className="text-[13px] font-bold text-ink">
