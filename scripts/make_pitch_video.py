@@ -1,5 +1,6 @@
-"""Assembles the presentation video (1920x1080, captions, no narration) from docs/video/pitch.
-Inputs: scenes.json, raw-<id>/ clips + offsets.json (web/scripts/record_pitch.mjs).
+"""Assembles the presentation video (1920x1080, Japanese narration + captions) from docs/video/pitch.
+Inputs: scenes.json, raw-<id>/ clips + offsets.json (web/scripts/record_pitch.mjs),
+n_<id>.mp3 narration + narration.json (word timings) from ElevenLabs.
 Run: python3 scripts/make_pitch_video.py  → docs/video/komatta-pitch.mp4"""
 import json, subprocess, glob, html
 from pathlib import Path
@@ -8,6 +9,11 @@ B = ROOT / "docs/video/pitch"
 OUT = ROOT / "docs/video/komatta-pitch.mp4"
 SC = json.load(open(B / "scenes.json"))
 OFF = json.load(open(B / "offsets.json"))
+NAR = json.load(open(B / "narration.json"))
+LEAD, TAIL = 0.35, 0.7
+# Which sentence end switches a two-caption scene to its second caption.
+SWITCH = {"tax": 1, "trash": 1, "allergy": 0, "tech": 1}
+def length(s): return round(max(s["dur"], LEAD + NAR[s["id"]]["dur"] + TAIL), 2)
 QR = ROOT / "docs/img/qr-demo.png"
 import base64
 qr64 = base64.b64encode(QR.read_bytes()).decode()
@@ -49,23 +55,26 @@ subprocess.run(["node", "-e", js], cwd=ROOT / "web", check=True)
 def run(*a): subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *a], check=True)
 segs = []
 for s in SC:
-    L = s["dur"]; caps = s.get("caps") or [None]
+    L = length(s); caps = s.get("caps") or [None]
+    cut = [L] if len(caps) == 1 else [LEAD + NAR[s["id"]]["ends"][SWITCH[s["id"]]] + 0.15, L]
     lst = B / f"c_{s['id']}.txt"
     with open(lst, "w") as f:
+        t = 0
         for k in range(len(caps)):
-            f.write(f"file 'p_{s['id']}_{k}.png'\nduration {L/len(caps):.3f}\n")
+            f.write(f"file 'p_{s['id']}_{k}.png'\nduration {cut[k]-t:.3f}\n"); t = cut[k]
         f.write(f"file 'p_{s['id']}_{len(caps)-1}.png'\n")
     seg = B / f"seg_{s['id']}.mp4"
-    sil = ["-f", "lavfi", "-t", str(L), "-i", "anullsrc=r=48000:cl=stereo"]
+    sil = ["-i", str(B / f"n_{s['id']}.mp3")]
+    au = f"[1:a]adelay={int(LEAD*1000)}:all=1,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{L}[a]"
     if "card" in s:
-        run("-f", "concat", "-safe", "0", "-i", str(lst), *sil, "-filter_complex", f"[0:v]fps=30,format=yuv420p,trim=0:{L}[v]", "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-crf", "20", "-c:a", "aac", "-shortest", str(seg))
+        run("-f", "concat", "-safe", "0", "-i", str(lst), *sil, "-filter_complex", f"[0:v]fps=30,format=yuv420p,trim=0:{L}[v];{au}", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-t", str(L), str(seg))
     else:
         clip = glob.glob(str(B / f"raw-{s['id']}" / "*.webm"))[0]
         run("-f", "concat", "-safe", "0", "-i", str(lst), *sil, "-i", clip, "-filter_complex",
-            f"[0:v]fps=30,format=yuv420p[bg];[2:v]trim=start={OFF[s['id']]:.3f},setpts=PTS-STARTPTS,fps=30,scale=585:996,tpad=stop_mode=clone:stop_duration=5,trim=0:{L}[ph];[bg][ph]overlay=1170:42,trim=0:{L}[v]",
-            "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-crf", "20", "-c:a", "aac", "-shortest", str(seg))
+            f"[0:v]fps=30,format=yuv420p[bg];[2:v]trim=start={OFF[s['id']]:.3f},setpts=PTS-STARTPTS,fps=30,scale=585:996,tpad=stop_mode=clone:stop_duration=5,trim=0:{L}[ph];[bg][ph]overlay=1170:42,trim=0:{L}[v];{au}",
+            "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-t", str(L), str(seg))
     segs.append(seg)
 with open(B / "segs.txt", "w") as f:
     for s in segs: f.write(f"file '{s.name}'\n")
 run("-f", "concat", "-safe", "0", "-i", str(B / "segs.txt"), "-c", "copy", "-movflags", "+faststart", str(OUT))
-print(OUT, sum(s["dur"] for s in SC), "s")
+print(OUT, sum(length(s) for s in SC), "s")
