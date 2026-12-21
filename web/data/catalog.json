@@ -528,7 +528,7 @@
     "title": "Find a tourist information center",
     "first_step": "Look for the red \"i\" sign. Staff speak English and can help with almost anything.",
     "show_ja": "観光案内所はどこですか？",
-    "url": "https://www.japan.travel/en/plan/list-of-tic/",
+    "url": "https://www.japan.travel/en/plan/tic/",
     "source": "JNTO",
     "url_note": "Checked by the daily link check (GitHub Actions).",
     "checked_at": "2026-12-21",
