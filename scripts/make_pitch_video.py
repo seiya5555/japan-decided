@@ -7,9 +7,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 B = ROOT / "docs/video/pitch"
 import os
-# SHORT=1 builds the under-2-minute cut: the presenter covers the problem, so those scenes are dropped.
+# SHORT=1 builds the short cut: the presenter covers the problem and the build story, so those scenes are dropped.
 SHORT = os.environ.get("SHORT") == "1"
-DROP = {"problem", "help", "install"} if SHORT else set()
+DROP = {"problem", "help", "install", "tech"} if SHORT else set()
 OUT = ROOT / ("docs/video/komatta-pitch-short.mp4" if SHORT else "docs/video/komatta-pitch.mp4")
 SC = [x for x in json.load(open(B / "scenes.json")) if x["id"] not in DROP]
 OFF = json.load(open(B / "offsets.json"))
