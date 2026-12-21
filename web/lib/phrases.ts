@@ -29,6 +29,21 @@ export const SHOW_EN: Record<string, string> = {
   heat: "I feel sick from the heat. Is there somewhere I can rest?",
   taxfree_airport: "Where is the tax-free procedure kiosk?",
   leftover_cash: "Can I pay in cash and put the rest on a card?",
+  ask_help: "Excuse me, I'm in trouble. Could you help me?",
+  tourist_info: "Where is the tourist information center?",
+  hotel_luggage: "Could you keep my bags until check-in?",
+  phone_charge: "Is there somewhere I can charge my phone?",
+  jr_pass: "I'd like to use my Japan Rail Pass.",
+  shinkansen: "A reserved shinkansen seat, please.",
+  bus_ride: "Does this bus go here?",
+  delay_certificate: "Could I have a delay certificate?",
+  reservation: "Can I book a table for today?",
+  tipping: "Thank you for the meal.",
+  post_office: "I'd like to send this parcel abroad.",
+  coin_laundry: "Where is a coin laundry?",
+  photo_ask: "Could you take our photo?",
+  police_box: "Where is the police box?",
+  earthquake: "Where is the evacuation site?",
 };
 
 // Lines to show people around you in an emergency (SOS screen).
@@ -58,12 +73,31 @@ export const ALLERGENS: Opt[] = [
   { id: "sesame", ja: "ごま", en: "sesame" },
   { id: "fish", ja: "魚", en: "fish" },
   { id: "shellfish", ja: "貝類", en: "shellfish" },
+  // from Japan's list of 20 recommended allergen labels
+  { id: "squid", ja: "いか", en: "squid" },
+  { id: "salmon_roe", ja: "いくら", en: "salmon roe" },
+  { id: "salmon", ja: "さけ", en: "salmon" },
+  { id: "mackerel", ja: "さば", en: "mackerel" },
+  { id: "almond", ja: "アーモンド", en: "almonds" },
+  { id: "beef", ja: "牛肉", en: "beef" },
+  { id: "pork", ja: "豚肉", en: "pork" },
+  { id: "chicken", ja: "鶏肉", en: "chicken" },
+  { id: "gelatin", ja: "ゼラチン", en: "gelatin" },
+  { id: "kiwi", ja: "キウイフルーツ", en: "kiwi" },
+  { id: "banana", ja: "バナナ", en: "bananas" },
+  { id: "apple", ja: "りんご", en: "apples" },
+  { id: "peach", ja: "もも", en: "peaches" },
+  { id: "yam", ja: "やまいも", en: "Japanese yam" },
 ];
 
 export const DIETS: Opt[] = [
   { id: "vegetarian", ja: "肉と魚は食べられません。", en: "I can't eat meat or fish." },
   { id: "vegan", ja: "肉、魚、卵、乳製品は食べられません。", en: "I can't eat meat, fish, eggs or dairy." },
   { id: "halal", ja: "豚肉とアルコールは食べられません。", en: "I can't eat pork or anything with alcohol." },
+  { id: "pescatarian", ja: "肉は食べられませんが、魚は食べられます。", en: "I don't eat meat, but fish is fine." },
+  { id: "no_beef", ja: "牛肉は食べられません。", en: "I can't eat beef." },
+  { id: "no_raw", ja: "生ものは食べられません。", en: "I can't eat raw food." },
+  { id: "no_alcohol", ja: "アルコールが入ったものは食べられません。", en: "I can't have anything with alcohol in it." },
 ];
 
 export type Built = { ja: string; en: string; big?: string };
@@ -97,4 +131,6 @@ export const STAFF_REPLIES: Opt[] = [
   { id: "there", ja: "あちらです", en: "It's over there (follow their hand)" },
   { id: "none", ja: "ありません", en: "We don't have it" },
   { id: "unknown", ja: "わかりません", en: "I don't know" },
+  { id: "ok", ja: "大丈夫です", en: "That's fine" },
+  { id: "cant", ja: "できません", en: "We can't do that" },
 ];

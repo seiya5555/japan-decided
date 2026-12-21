@@ -164,3 +164,9 @@ export function nowHHMM() {
   const d = new Date();
   return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
 }
+
+// Android or not, read once on the client (false during server render, so the iPhone link is the default).
+const noop = () => () => {};
+export function useIsAndroid(): boolean {
+  return useSyncExternalStore(noop, () => /Android/i.test(navigator.userAgent), () => false);
+}
