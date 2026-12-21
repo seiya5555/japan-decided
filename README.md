@@ -7,7 +7,7 @@ Type one line about your problem in Japan. We pick the one service that solves i
 ShipLab Hackathon 2026（テーマ「2026」）提出作品。
 
 - **公開デモ**：https://japan-decided-app.vercel.app （スマホで開くのがおすすめ。デモモード、下記）
-- 紹介動画：（YouTube の URL をここに）
+- 紹介動画（78秒）：https://youtu.be/T4ir3cEf0bo
 
 ![ホーム・緊急時・近くのゴミ箱・店員に見せる画面](docs/img/screens.png)
 
